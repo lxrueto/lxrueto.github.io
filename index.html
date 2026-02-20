@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Lxru</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Inter',Impact;
+    }
+
+    @keyframes glow-move {
+      0% {
+        transform: translateX(-30%)
+      }
+
+      50% {
+        transform: translateX(30%)
+      }
+
+      100% {
+        transform: translateX(-30%)
+      }
+    }
+
+    @keyframes glow-pulse {
+      0%, 100% {
+        opacity: .35
+      }
+
+      50% {
+        opacity: .6
+      }
+    }
+
+    .glow {
+      animation: glow-move 8s ease-in-out infinite,
+        glow-pulse 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen overflow-hidden bg-gradient-to-br from-black via--950 to-black"
+  id="background">
+  <div id="introOverlay" 
+     class="fixed inset-0 bg-black  flex items-center justify-center z-50 cursor-pointer transition-opacity duration-1000">
+    <h1 class="text-white text-2xl sm:text-2xl font-bold select-none">
+      &lt;- [ Deploy ] -&gt;
+    </h1>
+  </div>
+
+  <audio id="bgMusic" src="/assets/songs/The Epstein Island Song (Official Music Video) - Dr Phoxotic.mp3" preload="auto"></audio>
+
+  <div class="relative min-h-screen flex flex-col items-center justify-center px-5 gap-6"> 
+    
+
+    <div class="card bg-white/5 backdrop-blur-md border border-white-500/30 rounded-2xl p-6 w-96 flex items-center shadow-xl shadow-white-500/30 relative overflow-hidden transform-gpu
+           sm:scale-100 scale-105">
+
+    
+    <img src="/assets/1914d7491f859804188648efe8213ef6.png" class="w-20 h-20 rounded-full border-2 border-white-400/60 mr-4"
+      style="transform: translateZ(40px);" />
+
+    <div style="transform: translateZ(30px);">
+      <h2 class="text-2xl font-bold mb-1 text-white">Lxru</h2>
+      <p class="text-gray-300">Cyber Security Student</p>
+    </div>
+
+    <div class="absolute inset-0 pointer-events-none rounded-2xl
+                bg-gradient-to-r from-white-400/40 via-purple-400/40 to-pink-400/40
+                blur-2xl glow"></div>
+  </div>
+
+  <div
+    class="card bg-white/5 backdrop-blur-md border border-white-500/30 rounded-2xl p-2 w-96 flex justify-around items-center shadow-lg shadow-white-500/20 relative overflow-hidden transform-gpu
+           sm:scale-100 scale-300"
+    style="height: 60px;">
+
+    <a href="https://github.com/lxrueto" target="_blank"
+      class="flex flex-col items-center text-white hover:text-white 400 transition">
+      <i class="fab fa-github fa-2x"></i>
+    </a>
+
+    <a href="https://t.me/lxrucom" target="_blank"
+      class="flex flex-col items-center text-white hover:text-white transition">
+      <i class="fab fa-telegram fa-2x"></i>
+    </a>
+
+    <a href="https://discord.com/users/1351663512811733153" target="_blank"
+      class="flex flex-col items-center text-white hover:text-indigo-400 transition">
+      <i class="fab fa-discord fa-2x"></i>
+    </a>
+
+    <div class="absolute inset-0 pointer-events-none rounded-2xl
+                bg-gradient-to-r from-white-400/30 via-white-400/30 to-white-400/30
+                blur-xl glow"></div>
+  </div>
+
+</div>
+<script src="/script.js"></script>
+</body>
+</html>
+
